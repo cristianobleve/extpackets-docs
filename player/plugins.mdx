@@ -78,3 +78,14 @@ You can retrieve active plugin instances from any player instance:
 const hlsPlugin = player.getPlugin('ExtPlayerHLS');
 const providerPlugin = player.getPlugin('ExtPlayerVideoProvider');
 ```
+
+---
+
+## Provider Plugin Status (`ExtPlayerYouTube` and `ExtPlayerVimeo`)
+
+<Warning>
+  **Temporarily Disabled:** The `ExtPlayerYouTube` (`YouTubePlugin`) and `ExtPlayerVimeo` (`VimeoPlugin`) adapters are **temporarily disabled** until further revision (`MEDIA_PROVIDER_FLAGS.youtube = false`, `MEDIA_PROVIDER_FLAGS.vimeo = false`).
+</Warning>
+
+- Passing a YouTube or Vimeo URL to `PlayerCore` blocks embed initialization, marks the container with `.is-error`, and emits a controlled `DisabledProviderError` on the `'error'` event.
+- Registering or calling `YouTubePlugin.init()` or `VimeoPlugin.init()` directly while disabled throws `DisabledProviderError` so initialization fails safely without loading external iframe scripts.

@@ -57,13 +57,17 @@ npm install @cristianobleve/player
 
 Then import the library and stylesheet in your application:
 
+<Warning>
+  **Provider Notice:** YouTube and Vimeo integrations are **temporarily disabled** until further revision. Passing a YouTube or Vimeo URL blocks initialization and emits a controlled `DisabledProviderError`.
+</Warning>
+
 ```javascript
 import ExtPlayer from '@cristianobleve/player';
 import '@cristianobleve/player/css';
 
 const player = new ExtPlayer('#video-container', {
-  src: 'https://www.youtube.com/watch?v=L_LUpnjgPso', // Auto YouTube Embed!
-  title: 'YouTube Stream'
+  src: 'https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8', // Adaptive HLS stream
+  title: 'Adaptive HLS Stream'
 });
 ```
 

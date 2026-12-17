@@ -22,10 +22,14 @@ const player = new ExtPlayer('#video-target', {
 
 ## Options Table
 
+<Warning>
+  **Temporarily Disabled Sources:** **YouTube** and **Vimeo** URLs are **temporarily disabled** until further revision. Passing a YouTube or Vimeo source to `src` blocks initialization and emits a controlled `DisabledProviderError`.
+</Warning>
+
 | Option | Type | Default | Description |
 |---|---|---|---|
 | `target` | `string \| HTMLElement` | *(required)* | DOM element or CSS selector string |
-| `src` | `string` | `''` | Primary video source URL (MP4, HLS `.m3u8`, YouTube, Vimeo, Cloud link) |
+| `src` | `string` | `''` | Primary video source URL (MP4, HLS `.m3u8`, DASH `.mpd`, Cloud link; YouTube and Vimeo are temporarily disabled) |
 | `poster` | `string` | `''` | Custom image poster URL |
 | `autoPoster` | `boolean` | `true` | Auto-extract thumbnail frame from video if poster is omitted |
 | `title` | `string` | `''` | Title text displayed in the top header overlay bar |

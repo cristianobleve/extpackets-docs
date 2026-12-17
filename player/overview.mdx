@@ -1,16 +1,20 @@
 ---
 title: "ExtPlayer Overview"
-description: "A feature-rich, high-performance HTML5 video player with YouTube, HLS, DRM, and custom themes."
+description: "A modular HTML5 video player with HLS, DASH, DRM, and custom themes. YouTube and Vimeo are temporarily disabled."
 ---
 
 # ExtPlayer (`@cristianobleve/player`)
 
-**ExtPlayer** is an ultra-modular HTML5 video player crafted for modern web applications. It supports direct MP4/WebM files, automatic YouTube & Vimeo embedding, HLS adaptive streaming (`.m3u8`), Encrypted Media Extensions (DRM), and auto-poster frame extraction.
+<Warning>
+  **Temporary Provider Restriction:** **YouTube** and **Vimeo** integrations are **temporarily disabled** until further revision. Attempting to load a YouTube or Vimeo URL blocks playback initialization and returns a controlled `DisabledProviderError`.
+</Warning>
+
+**ExtPlayer** is a modular HTML5 video player crafted for modern web applications. It supports direct MP4/WebM files, HLS adaptive streaming (`.m3u8`), Encrypted Media Extensions (DRM), and auto-poster frame extraction. YouTube and Vimeo embed adapters remain in the codebase behind feature flags and are temporarily disabled until further revision.
 
 ## Features
 
-- 🖤 **Geometric Dark Monochrome Design**: Sharp `6px` radiuses, high contrast white accents, and clean UI controls (`theme: 'monochrome'`).
-- 🌐 **Universal Provider Engine (`VideoProviderPlugin`)**: Paste any YouTube, Vimeo, Dailymotion, Twitch, or Cloud Storage link (Google Drive, Dropbox, AWS S3/R2) and ExtPlayer will resolve and render the embed automatically.
+- **Geometric Dark Monochrome Design**: Sharp `6px` radiuses, high contrast white accents, and clean UI controls (`theme: 'monochrome'`).
+- **Universal Provider Engine (`VideoProviderPlugin`)**: Supports Dailymotion, Twitch, Loom, Streamable, Wistia, and Cloud Storage links (Google Drive, Dropbox, AWS S3/R2). YouTube and Vimeo integrations are temporarily disabled pending revision.
 - 📡 **Adaptive HLS Streaming**: Built-in `HLS.js` engine for seamless `.m3u8` playlist loading and quality switching.
 - 🖼️ **Auto-Poster Snapshot Extraction**: Automatically extracts a crisp thumbnail frame from the video if no poster image is specified.
 - 🤖 **Smart Autoplay Policy Handler**: Muted fallback with a tap-to-unmute banner if unmuted autoplay is restricted by the browser.

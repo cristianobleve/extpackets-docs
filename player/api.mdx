@@ -76,4 +76,4 @@ player.on('volumechange', ({ volume, muted }) => {
 | `'volumechange'` | `{ volume, muted }` | Fired when volume or mute state changes |
 | `'fullscreenchange'` | `{ isFullscreen }` | Fired when entering/exiting fullscreen |
 | `'qualitychange'` | `{ quality, bitrate }` | Fired when quality level switches |
-| `'error'` | `{ error }` | Fired when media playback error occurs |
+| `'error'` | `{ error }` | Fired when a media playback error or `DisabledProviderError` occurs (YouTube and Vimeo are temporarily disabled) |
